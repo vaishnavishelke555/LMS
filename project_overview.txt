@@ -1,0 +1,109 @@
+# SmartLMS Project Overview
+
+## Project Description
+SmartLMS is a Learning Management System (LMS) landing page website built with PHP, HTML, CSS, and JavaScript. It provides information about LMS features, pricing, security, and allows users to request demos, make inquiries, and book demos. There's also an admin section for managing the system.
+
+## Project Structure
+
+### Root Directory
+- index.php: Main landing page with hero section, features overview, pricing cards, and navigation
+- TODO.md: Task list for development
+
+### admin/ Directory
+- login.php: Admin login page with authentication
+- dashboard.php: Admin dashboard (likely for managing the system)
+- logout.php: Logout functionality
+
+### assets/ Directory
+- css/themes.css: CSS variables and theme styles for light/dark mode
+- js/theme-switcher.js: JavaScript for switching between light and dark themes
+
+### pages/ Directory
+- features.php: Detailed features page with feature cards
+- pricing.php: Pricing plans with different tiers
+- security.php: Security and compliance information
+- contact.php: Contact information
+- inquiry.php: Inquiry form for users to submit questions
+- book-demo.php: Page to book a live demo
+- request-demo.php: Form to request a demo
+
+## Code Explanation in Human Language
+
+### Frontend (HTML/CSS/JavaScript)
+- **Navigation Bar**: Fixed header with logo, menu links (Home, Features, Pricing, Security, Contact), and action buttons (Request Demo, Inquiry, Admin Login)
+- **Theme System**: Uses CSS variables for colors, supports light/dark mode switching
+- **Responsive Design**: Uses CSS Grid and Flexbox for layouts that work on different screen sizes
+- **Interactive Elements**: Hover effects, animations, and transitions for better user experience
+- **Forms**: Contact forms, login forms, demo request forms with validation
+
+### Backend (PHP)
+- **Session Management**: Uses PHP sessions for admin authentication
+- **Form Handling**: Processes form submissions (inquiries, demo requests, login)
+- **Security**: Password hashing for admin login, basic input validation
+- **Database**: Not implemented yet (mentioned in TODO), currently uses hardcoded credentials
+
+### Key Features
+- **Landing Page**: Hero section, feature highlights, pricing overview, testimonials
+- **User Actions**: Request demo, book demo, make inquiry, contact support
+- **Admin Panel**: Login system for administrators to manage the platform
+- **Theme Switching**: Users can toggle between light and dark themes
+
+## Simple Data Flow
+
+### User Journey
+1. **Visitor arrives at index.php**
+   - Sees landing page with navigation and content
+   - Can switch themes using theme switcher
+
+2. **Explores pages**
+   - Clicks navigation links to view features, pricing, security, contact
+   - Each page has consistent navigation and styling
+
+3. **Takes action**
+   - **Request Demo**: Goes to request-demo.php, fills form (no backend processing yet)
+   - **Book Demo**: Goes to book-demo.php, sees demo steps (no booking logic yet)
+   - **Inquiry**: Goes to inquiry.php, fills inquiry form (sends to LandingConnection.php - not in codebase)
+
+4. **Admin Access**
+   - Clicks "Admin Login" -> goes to admin/login.php
+   - Enters credentials -> if valid, redirects to admin/dashboard.php
+   - Can logout via admin/logout.php
+
+### Data Flow Diagram (Simplified)
+
+```
+User Browser
+    ↓
+index.php (Landing Page)
+    ↓
+Navigation → pages/*.php (Features, Pricing, etc.)
+    ↓
+Actions → Forms (Inquiry, Demo Request)
+    ↓
+Form Submission → PHP Processing (validation, session management)
+    ↓
+Admin Login → Session Creation → Dashboard Access
+```
+
+### Current Limitations
+- No database integration (TODO item)
+- Forms don't actually process data (just display)
+- No user registration/authentication for regular users
+- Static content only
+
+### Future Enhancements (from TODO.md)
+- Database integration
+- User management system
+- Email notifications
+- Payment processing
+- Advanced admin features
+
+## Technology Stack
+- **Frontend**: HTML5, CSS3, JavaScript
+- **Backend**: PHP 7+
+- **Styling**: Custom CSS with CSS Variables
+- **Icons**: Font Awesome
+- **Fonts**: Google Fonts (Inter)
+- **Database**: Not implemented (likely MySQL planned)
+
+This project is a well-structured landing page for an LMS product with modern web design practices, ready for backend integration and database connectivity.

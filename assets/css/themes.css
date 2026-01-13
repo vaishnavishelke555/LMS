@@ -1,0 +1,305 @@
+/* ================= THEME VARIABLES ================= */
+:root {
+  /* Default Theme (Ocean Blue) */
+  --primary: #2563eb;
+  --secondary: #38bdf8;
+  --accent: #06b6d4;
+  --bg: linear-gradient(135deg, #f0f9ff, #e0f2fe, #bae6fd, #7dd3fc);
+  --card-bg: rgba(255, 255, 255, 0.95);
+  --text: #0f172a;
+  --muted: #64748b;
+  --border: rgba(37, 99, 235, 0.2);
+  --shadow: rgba(37, 99, 235, 0.15);
+  --hover-shadow: rgba(37, 99, 235, 0.3);
+  --form-bg: rgba(255, 255, 255, 0.98);
+  --input-bg: #ffffff;
+  --input-border: rgba(37, 99, 235, 0.3);
+}
+
+/* Emerald Green Theme */
+[data-theme="green"] {
+  --primary: #059669;
+  --secondary: #10b981;
+  --accent: #34d399;
+  --bg: linear-gradient(135deg, #ecfdf5, #d1fae5, #a7f3d0, #6ee7b7);
+  --card-bg: rgba(255, 255, 255, 0.95);
+  --text: #064e3b;
+  --muted: #065f46;
+  --border: rgba(5, 150, 105, 0.2);
+  --shadow: rgba(5, 150, 105, 0.15);
+  --hover-shadow: rgba(5, 150, 105, 0.3);
+  --form-bg: rgba(255, 255, 255, 0.98);
+  --input-bg: #ffffff;
+  --input-border: rgba(5, 150, 105, 0.3);
+}
+
+/* Royal Purple Theme */
+[data-theme="purple"] {
+  --primary: #7c3aed;
+  --secondary: #a855f7;
+  --accent: #c084fc;
+  --bg: linear-gradient(135deg, #faf5ff, #f3e8ff, #e9d5ff, #d8b4fe);
+  --card-bg: rgba(255, 255, 255, 0.95);
+  --text: #581c87;
+  --muted: #7c2d92;
+  --border: rgba(124, 58, 237, 0.2);
+  --shadow: rgba(124, 58, 237, 0.15);
+  --hover-shadow: rgba(124, 58, 237, 0.3);
+  --form-bg: rgba(255, 255, 255, 0.98);
+  --input-bg: #ffffff;
+  --input-border: rgba(124, 58, 237, 0.3);
+}
+
+/* Sunset Orange Theme */
+[data-theme="orange"] {
+  --primary: #ea580c;
+  --secondary: #f97316;
+  --accent: #fb923c;
+  --bg: linear-gradient(135deg, #fff7ed, #fed7aa, #fdba74, #fb923c);
+  --card-bg: rgba(255, 255, 255, 0.95);
+  --text: #9a3412;
+  --muted: #c2410c;
+  --border: rgba(234, 88, 12, 0.2);
+  --shadow: rgba(234, 88, 12, 0.15);
+  --hover-shadow: rgba(234, 88, 12, 0.3);
+  --form-bg: rgba(255, 255, 255, 0.98);
+  --input-bg: #ffffff;
+  --input-border: rgba(234, 88, 12, 0.3);
+}
+
+/* Crimson Red Theme */
+[data-theme="red"] {
+  --primary: #dc2626;
+  --secondary: #ef4444;
+  --accent: #f87171;
+  --bg: linear-gradient(135deg, #fef2f2, #fee2e2, #fecaca, #fca5a5);
+  --card-bg: rgba(255, 255, 255, 0.95);
+  --text: #991b1b;
+  --muted: #b91c1c;
+  --border: rgba(220, 38, 38, 0.2);
+  --shadow: rgba(220, 38, 38, 0.15);
+  --hover-shadow: rgba(220, 38, 38, 0.3);
+  --form-bg: rgba(255, 255, 255, 0.98);
+  --input-bg: #ffffff;
+  --input-border: rgba(220, 38, 38, 0.3);
+}
+
+/* Midnight Dark Theme */
+[data-theme="dark"] {
+  --primary: #6366f1;
+  --secondary: #8b5cf6;
+  --accent: #a78bfa;
+  --bg: linear-gradient(135deg, #0f172a, #1e293b, #334155, #475569);
+  --card-bg: rgba(30, 41, 59, 0.95);
+  --text: #f1f5f9;
+  --muted: #cbd5e1;
+  --border: rgba(99, 102, 241, 0.3);
+  --shadow: rgba(0, 0, 0, 0.3);
+  --hover-shadow: rgba(99, 102, 241, 0.4);
+  --form-bg: rgba(30, 41, 59, 0.98);
+  --input-bg: rgba(51, 65, 85, 0.8);
+  --input-border: rgba(99, 102, 241, 0.4);
+}
+
+/* Golden Yellow Theme */
+[data-theme="yellow"] {
+  --primary: #d97706;
+  --secondary: #f59e0b;
+  --accent: #fbbf24;
+  --bg: linear-gradient(135deg, #fffbeb, #fef3c7, #fde68a, #fcd34d);
+  --card-bg: rgba(255, 255, 255, 0.95);
+  --text: #92400e;
+  --muted: #b45309;
+  --border: rgba(217, 119, 6, 0.2);
+  --shadow: rgba(217, 119, 6, 0.15);
+  --hover-shadow: rgba(217, 119, 6, 0.3);
+  --form-bg: rgba(255, 255, 255, 0.98);
+  --input-bg: #ffffff;
+  --input-border: rgba(217, 119, 6, 0.3);
+}
+
+/* Teal Cyan Theme */
+[data-theme="teal"] {
+  --primary: #0d9488;
+  --secondary: #14b8a6;
+  --accent: #5eead4;
+  --bg: linear-gradient(135deg, #f0fdfa, #ccfbf1, #99f6e4, #5eead4);
+  --card-bg: rgba(255, 255, 255, 0.95);
+  --text: #0f766e;
+  --muted: #115e59;
+  --border: rgba(13, 148, 136, 0.2);
+  --shadow: rgba(13, 148, 136, 0.15);
+  --hover-shadow: rgba(13, 148, 136, 0.3);
+  --form-bg: rgba(255, 255, 255, 0.98);
+  --input-bg: #ffffff;
+  --input-border: rgba(13, 148, 136, 0.3);
+}
+
+/* Pink Rose Theme */
+[data-theme="pink"] {
+  --primary: #db2777;
+  --secondary: #ec4899;
+  --accent: #f9a8d4;
+  --bg: linear-gradient(135deg, #fdf2f8, #fce7f3, #fbcfe8, #f9a8d4);
+  --card-bg: rgba(255, 255, 255, 0.95);
+  --text: #9d174d;
+  --muted: #be185d;
+  --border: rgba(219, 39, 119, 0.2);
+  --shadow: rgba(219, 39, 119, 0.15);
+  --hover-shadow: rgba(219, 39, 119, 0.3);
+  --form-bg: rgba(255, 255, 255, 0.98);
+  --input-bg: #ffffff;
+  --input-border: rgba(219, 39, 119, 0.3);
+}
+
+/* ================= THEME SELECTOR STYLES ================= */
+.theme-selector {
+  position: relative;
+  display: inline-block;
+}
+
+.theme-selector select {
+  background: var(--card-bg);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m6 8 4 4 4-4'/%3e%3c/svg%3e");
+  background-position: right 8px center;
+  background-repeat: no-repeat;
+  background-size: 16px;
+  padding-right: 32px;
+}
+
+.theme-selector select:hover {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.theme-selector select:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+/* ================= PROFESSIONAL FORM STYLES ================= */
+form {
+  background: var(--form-bg);
+  backdrop-filter: blur(20px);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 40px;
+  box-shadow: 0 20px 60px var(--shadow);
+  transition: all 0.4s ease;
+}
+
+form:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 30px 80px var(--hover-shadow);
+}
+
+input, select, textarea {
+  background: var(--input-bg);
+  border: 2px solid var(--input-border);
+  border-radius: 12px;
+  padding: 16px 20px;
+  font-size: 16px;
+  color: var(--text);
+  transition: all 0.3s ease;
+  width: 100%;
+  margin-bottom: 16px;
+  outline: none;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(var(--primary-rgb, 37, 99, 235), 0.1);
+  transform: translateY(-2px);
+}
+
+input:hover, select:hover, textarea:hover {
+  border-color: var(--secondary);
+  transform: translateY(-1px);
+}
+
+button, .btn {
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 16px 32px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 25px var(--shadow);
+  position: relative;
+  overflow: hidden;
+}
+
+button::before, .btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+  transition: left 0.5s;
+}
+
+button:hover::before, .btn:hover::before {
+  left: 100%;
+}
+
+button:hover, .btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px var(--hover-shadow);
+}
+
+button:active, .btn:active {
+  transform: translateY(-1px);
+}
+
+/* Card backgrounds for forms */
+.card, .pricing-card, .score-card, .security-card, .feature-card {
+  background: var(--card-bg);
+  backdrop-filter: blur(20px);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: 0 15px 40px var(--shadow);
+  transition: all 0.4s ease;
+}
+
+.card:hover, .pricing-card:hover, .score-card:hover, .security-card:hover, .feature-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 25px 60px var(--hover-shadow);
+}
+
+/* ================= RESPONSIVE THEMES ================= */
+@media (max-width: 768px) {
+  .theme-selector select {
+    font-size: 12px;
+    padding: 6px 10px;
+    padding-right: 28px;
+  }
+
+  form {
+    padding: 24px;
+    margin: 16px;
+  }
+
+  input, select, textarea {
+    padding: 12px 16px;
+    font-size: 14px;
+  }
+
+  button, .btn {
+    padding: 12px 24px;
+    font-size: 14px;
+  }
+}
